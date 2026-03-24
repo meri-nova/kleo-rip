@@ -44,7 +44,8 @@ pnpm install
 ```
 
 ### 2. Environment Setup
-Create `.env.local` file:
+#*You don't need supabase account if you are using local scraper"
+But if you want to use Supbase database then Create `.env.local` file:
 ```env
 NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
 NEXT_PUBLIC_SUPABASE_ANON_KEY=your_anon_key
