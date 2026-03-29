@@ -36,9 +36,11 @@ yarn-error.log*
 # Database setup scripts (keep .sql but not .js)
 setup-database.js
 
-# Scraped data files (local testing)
-scraped-data/profiles/*.json
-scraped-data/posts/*.json
+# Scraped data files (local testing — never commit)
+scraped-data/
+
+# LinkedIn session cookies (sensitive — never commit)
+sessions/
 
 # IDE
 .vscode/
